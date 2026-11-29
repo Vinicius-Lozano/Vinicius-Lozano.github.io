@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinicius Lozano De Oliveira | Tech Lead, PM e QA</title>
+<meta name="description" content="Tech Lead e PM com certificação ISTQB CTFL. Sistemas em produção, squads de desenvolvimento e qualidade de software. Belém, Brasil, com disponibilidade para mudança para o Sul.">
+<meta property="og:title" content="Vinicius Lozano De Oliveira | Tech Lead, PM e QA">
+<meta property="og:description" content="Sistemas em produção, squads de desenvolvimento e qualidade de software.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#00199e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300199e'/%3E%3Cpath d='M9 10l7 13 7-13' fill='none' stroke='%232ec1e0' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#00199e;
+  --cyan:#2ec1e0;
+  --night:#0b1030;
+  --ink:#14172b;
+  --muted:#4a5068;
+  --line:#d9deeb;
+  --paper:#fbfcfe;
+  --tint:#eef1fa;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:var(--blue);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--blue);color:#fff;padding:.6rem 1rem;border-radius:6px;z-index:10}
+.skip:focus{top:1rem}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 1.25rem}
+
+/* topo */
+.top{border-bottom:1px solid var(--line);background:var(--paper)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem}
+.brand{font:700 1rem/1 var(--head);color:var(--blue);text-decoration:none}
+.top nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .7rem;color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;border-radius:6px}
+.top nav a:hover{background:var(--tint)}
+
+/* hero */
+.hero{padding:3.5rem 0 4rem}
+.hero .wrap{display:grid;gap:2.5rem}
+.where{display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;color:var(--muted);margin:0 0 1rem}
+.where svg{flex:none;color:var(--blue)}
+h1{font:700 clamp(2.4rem,6.2vw,4.4rem)/1.02 var(--head);letter-spacing:-.025em;margin:0 0 .6rem;color:var(--blue);text-wrap:balance}
+.role{font:500 clamp(1.15rem,2.4vw,1.5rem)/1.3 var(--head);margin:0 0 1.5rem;color:var(--ink)}
+.lead{max-width:62ch;margin:0 0 1.75rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.15rem;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--blue);transition:background-color .18s ease,color .18s ease}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:#000f66;border-color:#000f66}
+.btn.ghost{color:var(--blue);background:transparent}
+.btn.ghost:hover{background:var(--tint)}
+.btn svg{flex:none}
+
+/* relatório de execução: o elemento de destaque */
+.report{background:var(--night);color:#e7ebff;border-radius:14px;padding:1.25rem 1.25rem 1.1rem;font:400 .9rem/1.5 var(--mono);box-shadow:0 1px 0 rgba(255,255,255,.06) inset}
+.report header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-bottom:.9rem;margin-bottom:.4rem;border-bottom:1px solid rgba(255,255,255,.14);color:#aab3d9}
+.report header strong{color:#fff;font-weight:500}
+.report ol{list-style:none;margin:0;padding:0}
+.report li{display:grid;grid-template-columns:1.25rem 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.08);opacity:0;animation:run .45s ease forwards;animation-delay:calc(var(--i) * .38s + .3s)}
+.report li:last-child{border-bottom:0}
+.report .ok{color:var(--cyan);margin-top:.2rem}
+.report .t{display:block;color:#fff}
+.report .d{display:block;color:#aab3d9;font-size:.84rem}
+.report .d a{color:#cfe9ff}
+.report footer{margin-top:.5rem;padding-top:.8rem;border-top:1px solid rgba(255,255,255,.14);color:var(--cyan);opacity:0;animation:run .45s ease forwards;animation-delay:2.4s}
+@keyframes run{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* seções */
+section.block{padding:3.25rem 0;border-top:1px solid var(--line)}
+section.block>.wrap{display:grid;gap:1.5rem}
+h2{font:700 clamp(1.6rem,3.2vw,2.1rem)/1.15 var(--head);letter-spacing:-.015em;margin:0;color:var(--ink)}
+h3{font:700 1.15rem/1.3 var(--head);margin:0 0 .25rem;color:var(--ink)}
+.meta{font:400 .85rem/1.4 var(--mono);color:var(--muted);margin:0}
+ul.plain{margin:0;padding:0;list-style:none}
+ul.plain li{position:relative;padding-left:1.1rem;margin:0 0 .6rem;max-width:68ch}
+ul.plain li::before{content:"";position:absolute;left:0;top:.72em;width:.45rem;height:.45rem;border-radius:1px;background:var(--cyan);outline:1px solid var(--blue)}
+
+/* habilidades */
+.skills{display:grid;gap:1.5rem}
+.skills dt{font:700 1.02rem/1.3 var(--head);margin:0 0 .35rem}
+.skills dd{margin:0;max-width:68ch;color:var(--muted)}
+
+/* linha do tempo (sequência real) */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--line)}
+.timeline>li{position:relative;padding:0 0 2.5rem}
+.timeline>li:last-child{padding-bottom:0}
+.timeline>li::before{content:"";position:absolute;left:calc(-1.5rem - 7px);top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--blue)}
+.group{margin:1.25rem 0 .5rem;font:700 .98rem/1.3 var(--head);color:var(--blue)}
+
+/* formação */
+.edu{display:grid;gap:1.1rem;margin:0;padding:0;list-style:none}
+.edu li{padding-left:1rem;border-left:3px solid var(--cyan)}
+.edu .meta{margin-top:.1rem}
+
+/* projetos */
+.proj{display:grid;gap:1.5rem}
+.proj article{padding:1.25rem 0 0;border-top:1px solid var(--line)}
+.proj article:first-child{border-top:0;padding-top:0}
+.proj p{margin:.25rem 0 0;max-width:68ch}
+
+/* contato */
+.contact{background:var(--night);color:#e7ebff;border-top:0}
+.contact h2{color:#fff}
+.contact a{color:#cfe9ff}
+.contact ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.contact li a{display:inline-flex;align-items:center;min-height:44px;font-size:1.1rem}
+.contact .note{color:#aab3d9;max-width:60ch;margin:0}
+footer.site{padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+
+@media (min-width:900px){
+  .hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:3.5rem}
+  section.block>.wrap{grid-template-columns:220px minmax(0,1fr);gap:2.5rem}
+  section.block h2{position:sticky;top:1.5rem;align-self:start}
+  .skills{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .top nav{display:none}
+  .report{font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .report li,.report footer{animation:none;opacity:1}
+  .btn{transition:none}
+}
+@media print{
+  .top,.actions,.skip{display:none}
+  body{font-size:10.5pt;background:#fff}
+  .report,.contact{background:#fff;color:#000;border:1px solid #999}
+  .report *,.contact *{color:#000!important}
+  .report li,.report footer{opacity:1;animation:none}
+  section.block{padding:1rem 0;break-inside:avoid-page}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="#topo">Vinicius Lozano</a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="conteudo">
+<section class="hero" id="topo" aria-labelledby="nome">
+  <div class="wrap">
+    <div>
+      <p class="where">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        Belém, Brasil, com disponibilidade para mudança para o Sul
+      </p>
+      <h1 id="nome">Vinicius Lozano De Oliveira</h1>
+      <p class="role">Tech Lead, PM e QA</p>
+      <p class="lead">Tech Lead e PM com quase um ano de experiência desenvolvendo e mantendo sistemas reais em produção. A maior parte do meu trabalho é corrigir erros e estabilizar sistemas já criados e buscar ideias e soluções técnicas para sistemas novos. Certificado ISTQB CTFL, cursando o 6º semestre de Ciência da Computação (UNAMA). Líder, PM e gestor de dois squads de desenvolvedores que produzem sistemas para a UNAMA.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:viniciuslozanodeoliveira@gmail.com">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Enviar e-mail
+        </a>
+        <a class="btn ghost" href="curriculo-vinicius-lozano.pdf" download>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+          Baixar currículo (PDF)
+        </a>
+      </div>
+    </div>
+
+    <aside class="report" aria-label="Resumo em formato de relatório de testes">
+      <header><strong>relatório de execução: perfil</strong><span>5 de 5 aprovados</span></header>
+      <ol>
+        <li style="--i:0"><svg class="ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><span class="t">ISTQB CTFL</span><span class="d">certificado em agosto de 2026 · <a href="https://bcr.bstqb.org.br/validate/26-CTFL-16158-BR">verificar 26-CTFL-16158-BR</a></span></span></li>
+        <li style="--i:1"><svg class="ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><span class="t">Precatórios em produção</span><span class="d">sistema usado por 3 prefeituras</span></span></li>
+        <li style="--i:2"><svg class="ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><span class="t">Roteiro de casos de teste</span><span class="d">mais de 400 linhas, manuais e automatizados</span></span></li>
+        <li style="--i:3"><svg class="ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><span class="t">Gestão de squads</span><span class="d">2 squads de 7 desenvolvedores</span></span></li>
+        <li style="--i:4"><svg class="ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><span class="t">Backlog no Jira</span><span class="d">mais de 200 issues criadas</span></span></li>
+      </ol>
+      <footer>fim da execução: nenhuma falha</footer>
+    </aside>
+  </div>
+</section>
+
+<section class="block" id="experiencia" aria-labelledby="h-exp">
+  <div class="wrap">
+    <h2 id="h-exp">Experiência</h2>
+    <ol class="timeline">
+      <li>
+        <h3>Desenvolvedor PJ, Tech Lead e PM</h3>
+        <p class="meta">Julho 2026 até o presente · Sistemas de gestão pública e educacional</p>
+
+        <p class="group">Sistemas em produção</p>
+        <ul class="plain">
+          <li>Reestruturei e estabilizei um sistema de precatórios (recadastramento de beneficiários do FUNDEF) usado por 3 prefeituras, hoje em produção, com análise por Comissão, esteira de recursos e dossiê do beneficiário.</li>
+          <li>Separei a base de código em um repositório por município, reduzindo o risco de uma correção afetar outro cliente.</li>
+          <li>Executei trocas de base de dados em produção (carga horária de servidores) com plano de ação, conferência e relatório de resultado, incluindo a lista de e-mails inválidos.</li>
+          <li>Automatizei o envio de logs de erro por celular para acompanhar a produção.</li>
+          <li>Atuei em sistemas que tratam dados pessoais sensíveis de beneficiários, com campos criptografados.</li>
+        </ul>
+
+        <p class="group">Qualidade e entrega</p>
+        <ul class="plain">
+          <li>Validei cada entrega com os usuários antes da liberação (UAT), tratei defeitos reportados e acompanhei a lista do recadastramento em produção, com plantão na entrega.</li>
+          <li>Mantenho o roteiro de casos de teste do sistema educacional (mais de 400 linhas: login, perfis de acesso e multi-município, com casos manuais e automatizados) e a suíte automatizada em pytest.</li>
+          <li>Defini a verificação de qualidade antes de cada entrega: testes automatizados (pytest e vitest), lint, checagem de tipos, migrações e build.</li>
+          <li>Padronizei a rastreabilidade: todo commit e PR leva a chave da task do Jira, validada por hook e CI.</li>
+        </ul>
+
+        <p class="group">Liderança e arquitetura</p>
+        <ul class="plain">
+          <li>Lidero o porte de um ERP legado (NestJS e MySQL) para uma arquitetura nova em Django e React, com PRs revisados por task.</li>
+          <li>Coordeno a orquestração com IA de vários sistemas criados por pessoas de fora de TI e os transcrevo para uma infraestrutura robusta e funcional.</li>
+          <li>Gerencio backlog e sprints no Jira (mais de 200 issues criadas), definindo critérios de aceite e Definition of Done.</li>
+          <li>Faço a prospecção de soluções técnicas: avalio alternativas, estimo esforço e proponho a arquitetura ao cliente.</li>
+        </ul>
+      </li>
+
+      <li>
+        <h3>Gestor de Squads</h3>
+        <p class="meta">Abril 2026 até o presente · V3lOZ (startup do ecossistema UNAMA)</p>
+        <ul class="plain" style="margin-top:.75rem">
+          <li>Coordeno dois squads de 7 desenvolvedores cada, que produzem sistemas para a UNAMA, planejando sprints, distribuindo tarefas e acompanhando as entregas.</li>
+          <li>Mantive e entreguei sistemas hoje usados na UNAMA, atuando em todo o ciclo de desenvolvimento com SCRUM.</li>
+        </ul>
+      </li>
+
+      <li>
+        <h3>Estagiário Full Stack</h3>
+        <p class="meta">Maio 2025 a abril 2026 · V3lOZ (startup do ecossistema UNAMA)</p>
+        <ul class="plain" style="margin-top:.75rem">
+          <li>Trabalhei em diversos projetos usados na UNAMA e em empresas parceiras, em todo o ciclo de desenvolvimento com SCRUM.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="habilidades" aria-labelledby="h-hab">
+  <div class="wrap">
+    <h2 id="h-hab">Habilidades técnicas</h2>
+    <dl class="skills">
+      <div><dt>Qualidade e testes</dt><dd>ISTQB CTFL, casos de teste, testes funcionais e de regressão, UAT, gestão de defeitos, critérios de aceite e Definition of Done, pytest, vitest.</dd></div>
+      <div><dt>IA e produtividade</dt><dd>Orquestração de agentes de IA e desenvolvimento acelerado com IA, com alta produtividade na entrega de sistemas completos; RAG e chatbots.</dd></div>
+      <div><dt>Gestão e metodologias</dt><dd>SCRUM, gestão de squads, planejamento de sprints, Jira, levantamento de requisitos.</dd></div>
+      <div><dt>Linguagens e frameworks</dt><dd>Python, Django, JavaScript, TypeScript, React, Vue.js, HTML, CSS, C++.</dd></div>
+      <div><dt>Ferramentas e idiomas</dt><dd>Git, GitHub, Docker, n8n, Quasar Framework, inglês (C1, avançado).</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="block" id="formacao" aria-labelledby="h-for">
+  <div class="wrap">
+    <h2 id="h-for">Formação e certificações</h2>
+    <ul class="edu">
+      <li><h3>Ciência da Computação (6º semestre)</h3><p class="meta">UNAMA, bacharelado · 2026 até o presente</p></li>
+      <li><h3>Análise e Desenvolvimento de Sistemas</h3><p class="meta">UNAMA, tecnólogo · 2024 a 2026</p></li>
+      <li><h3>ISTQB Certified Tester Foundation Level (CTFL)</h3><p class="meta">BSTQB/ISTQB · agosto de 2026 · <a href="https://bcr.bstqb.org.br/validate/26-CTFL-16158-BR">verificar ID 26-CTFL-16158-BR</a></p></li>
+      <li><h3>Python 3</h3><p class="meta">FreeCodeCamp · 2024</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="projetos" aria-labelledby="h-pro">
+  <div class="wrap">
+    <h2 id="h-pro">Projetos</h2>
+    <div class="proj">
+      <article>
+        <h3>NutriControl: ficha técnica e CMV</h3>
+        <p>Desenvolvi um sistema web de ficha técnica e controle de CMV para uma nutricionista, com painel de lucro, gastos e produtos mais vendidos.</p>
+      </article>
+      <article>
+        <h3>Automação de fluxo cadastral de alunos (academia)</h3>
+        <p>Eliminei o processamento manual de dados no registro de alunos, integrando Google Forms, Planilhas e n8n, com scripts em Python que preenchem contratos em PDF e enviam por e-mail e WhatsApp.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contato" aria-labelledby="h-con">
+  <div class="wrap">
+    <h2 id="h-con">Contato</h2>
+    <div>
+      <p class="note" style="margin-bottom:1rem">Moro em Belém e tenho disponibilidade para me mudar para o Sul do Brasil.</p>
+      <ul>
+        <li><a href="mailto:viniciuslozanodeoliveira@gmail.com">viniciuslozanodeoliveira@gmail.com</a></li>
+        <li><a href="tel:+5591988527929">+55 91 98852-7929</a></li>
+        <li><a href="https://www.linkedin.com/in/vinicius-lozano-dev">linkedin.com/in/vinicius-lozano-dev</a></li>
+        <li><a href="https://github.com/Vinicius-Lozano">github.com/Vinicius-Lozano</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site"><div class="wrap">Vinicius Lozano De Oliveira · Belém, Brasil</div></footer>
+</body>
+</html>
